@@ -1,0 +1,1 @@
+{"virtualbox":{"/home/vagrant/tp1-wordpress":{"guestpath":"/home/vagrant/tp1-wordpress","hostpath":"C:/Users/anagu/Downloads/tp1-vagrant/tp1-wordpress","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/Users/anagu/Downloads/tp1-vagrant","disabled":false,"__vagrantfile":true}}}
